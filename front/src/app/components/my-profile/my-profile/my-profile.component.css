@@ -1,0 +1,38 @@
+.example-form {
+    min-width: 150px;
+    max-width: 500px;
+    width: 100%;
+    margin: 10em auto;
+  }
+  
+  .example-full-width {
+    width: 100%;
+  }
+  
+  td {
+    padding-right: 8px;
+  }
+
+  table {
+      width: 70%;
+  }
+
+   .my-profile-view {
+    display: inline-block;
+    width: 50%;
+  }
+
+  .change-pass-button {
+      text-align: center;
+  }
+
+  .my-header {
+    /* margin-left: 5%; */
+    text-align: center;
+  }
+
+  
+  .executed-transactions-header {
+    margin-right: 30%;
+    text-align: center;
+  }
